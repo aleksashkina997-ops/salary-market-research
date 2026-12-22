@@ -8,13 +8,20 @@
 Можно приложить описание вакансии или заметки со звонка. Скилл задаст до трёх вопросов. Добавить нечего — скажи «больше ничего нет, продолжай».
 
 ## Как поставить
-**Claude.** Plugins → Add → Add marketplace → вставь ссылку на этот репозиторий → добавь `salary-market-research`. Либо скачай файл `.skill` из раздела Releases и загрузи его через Add → Upload plugin.
+**Claude.** Plugins → Add → Add marketplace → вставь ссылку `https://github.com/aleksashkina997-ops/salary-market-research` → добавь `salary-market-research`. Должно быть включено Settings → Capabilities → Code execution and file creation.
+
+**Codex.** Напиши в чат: «Установи скилл отсюда: https://github.com/aleksashkina997-ops/salary-market-research/tree/main/plugins/salary-market-research/skills/salary-market-research»
+
+**ChatGPT.** Есть раздел Plugins → Skills? Нажми Create → Upload from your computer и загрузи [архив](https://github.com/aleksashkina997-ops/salary-market-research/raw/main/download/salary-market-research.zip). Раздела нет? Скачай [один файл](https://github.com/aleksashkina997-ops/salary-market-research/raw/main/download/salary-market-research-chatgpt.md), прикрепи к новому чату и напиши «работай по этой методике».
 
 **Claude Code.** `/plugin install salary-market-research --marketplace aleksashkina997-ops/salary-market-research`
 
-**Codex.** Напиши в чат: `$skill-installer install https://github.com/aleksashkina997-ops/salary-market-research/tree/main/plugins/salary-market-research/skills/salary-market-research`
+### Чтобы вакансий нашлось больше
+Подключи по желанию, скилл работает и без них:
+- **Firecrawl** читает сайты, которые не открывает обычный поиск. [Подключить в Claude](https://claude.ai/directory/connectors/firecrawl). В Codex напиши «подключи мне MCP Firecrawl: https://mcp.firecrawl.dev/v2/mcp-oauth».
+- **ScoutMesh** добавляет вакансии с Indeed и сверку с Glassdoor. Зарегистрируйся на [getscoutmesh.com](https://getscoutmesh.com), возьми в аккаунте адрес MCP-сервера. В Claude: Plugins → Add → Add custom connector. В Codex: «подключи мне MCP ScoutMesh» и дай этот адрес.
 
-**ChatGPT.** Если на аккаунте есть раздел Skills, загрузи архив из Releases туда. Если нет, создай проект и приложи файлы из папки скилла.
+После подключения открой новый чат.
 
 ## Что получишь
 Отчёт прямо в переписке: вывод и таблица «бюджет → кого привлечём → что это значит для компании», которые можно переслать нанимающему. Ниже вакансии со ссылками, на которых всё посчитано, и компании для хантинга.
