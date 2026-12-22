@@ -1,0 +1,20 @@
+{
+    "name": "intouch-recruiting-tools",
+    "interface": {
+        "displayName": "HR tools"
+    },
+    "plugins": [
+        {
+            "name": "salary-market-research",
+            "source": {
+                "source": "local",
+                "path": "./plugins/salary-market-research"
+            },
+            "policy": {
+                "installation": "AVAILABLE",
+                "authentication": "ON_INSTALL"
+            },
+            "category": "Productivity"
+        }
+    ]
+}

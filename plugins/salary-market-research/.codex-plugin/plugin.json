@@ -1,0 +1,14 @@
+{
+    "name": "salary-market-research",
+    "version": "1.2.0",
+    "description": "Зарплатный рынок под вакансию: бюджет, сценарии найма, карта компаний для хантинга. Работает по описанию вакансии или голосовой заметке.",
+    "author": {
+        "name": "InTouch People Systems"
+    },
+    "skills": "./skills/",
+    "interface": {
+        "displayName": "Зарплатный рынок под вакансию",
+        "shortDescription": "Бюджет, сценарии найма и карта компаний",
+        "category": "Productivity"
+    }
+}

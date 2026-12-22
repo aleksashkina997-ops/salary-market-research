@@ -1,0 +1,14 @@
+{
+    "name": "intouch-recruiting-tools",
+    "description": "Инструменты для рекрутеров и HR",
+    "owner": {
+        "name": "InTouch People Systems"
+    },
+    "plugins": [
+        {
+            "name": "salary-market-research",
+            "source": "./plugins/salary-market-research",
+            "description": "Зарплатный рынок под вакансию: бюджет, сценарии найма, карта компаний для хантинга. Работает по описанию вакансии или голосовой заметке."
+        }
+    ]
+}
